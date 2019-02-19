@@ -25,16 +25,6 @@ $ creary --version
 
 ### Available commands
 
-#### Creary
-
-##### suggest-password
-Prints a random password
-
-```bash
-$ creary suggest-password
-```
-
-##### create-role-password
 ```bash
 $ creary new-account creator wif user active posting memo owner json fee cgy
 ```
