@@ -4,7 +4,7 @@
 Execute a script when detect account balance movement
 
 ```bash
-$ crea-account notify [OPTIONS] <username>
+$ crea-ex notify [OPTIONS] <username>
 ```
 ##### Options
  - `-b, --block`: Scan since block.
