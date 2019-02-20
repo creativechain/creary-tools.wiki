@@ -2,7 +2,7 @@
 
 ### Install
 ```bash 
-$ npm install -g creary-tools 
+$ npm install -g @creativechain-fdn/creary-tools
 ```
 
 ### Global options
