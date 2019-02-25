@@ -1,24 +1,24 @@
 # Creary Tools Documentation
 
 ### Install
-```bash 
+``` 
 $ npm install -g @creativechain-fdn/creary-tools
 ```
 
 ### Global options
 The following options can be use for any command:
 
-- ```bash -h, --help```: Show help for command usage. Eg:
-```bash 
+- ```-h, --help```: Show help for command usage. Eg:
+``` 
 $ creary --help
 ```
 
-- ```bash -n, --node```: Set crea node to relay operations. Eg. 
-```bash 
+- ```-n, --node```: Set crea node to relay operations. Eg. 
+``` 
 $ creary ... --node https://localhost:1886
 ```
 
-- ```bash -v, --version```: Show command version. Eg. 
-```bash 
+- ```-v, --version```: Show command version. Eg. 
+```
 $ creary --version
 ```
