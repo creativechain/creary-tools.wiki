@@ -15,7 +15,7 @@ $ creary --help
 
 - ```-n, --node```: Set crea node to relay operations. Eg. 
 ``` 
-$ creary ... --node https://localhost:1886
+$ creary ... --node https://localhost:1996
 ```
 
 - ```-v, --version```: Show command version. Eg. 
