@@ -11,7 +11,7 @@ $ crea-ex notify [OPTIONS] <username>
  - `-i, --only-inputs`: Notify only inputs transactions.
  - `-s, --script <script>`: Command to execute.
 
-### Arguments of notification
+### Arguments received in notification
 
 * `block_height`: Block height where transaction is detected.
 * `block_hash`: Block hash where transaction is detected.
