@@ -7,7 +7,7 @@ Create Or Update witness.
 $ update <wif> <witness> <owner> <url> <signingKey> <props> <fee>
 ```
 
-### update
+### update-price
 Update Crea feed price with internal market ticker.
 
 ```bash
