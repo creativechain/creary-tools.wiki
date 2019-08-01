@@ -11,5 +11,5 @@ $ crea-tx transfer <from> <to> <amount> <memo> <wif>
 Delegate Energy to another account.
 
 ```bash
-$ delegateEnergy <delegator> <delegatee> <cgy> <wif>
+$ crea-tx delegateEnergy <delegator> <delegatee> <cgy> <wif>
 ```
